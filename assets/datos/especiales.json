@@ -1,0 +1,26 @@
+[
+  {
+    "id": "original",
+    "detalle": "El tiramisú clásico, hecho con café."
+  },
+  {
+    "id": "matcha",
+    "detalle": "Tiramisú hecho con té matcha."
+  },
+  {
+    "id": "coco",
+    "detalle": "Tiramisú hecho con coco."
+  },
+  {
+    "id": "pistacho",
+    "detalle": "Tiramisú hecho con pistacho."
+  },
+  {
+    "id": "galleta",
+    "detalle": "Tiramisú hecho con galletas Oreo."
+  },
+  {
+    "id": "navideno-especial",
+    "detalle": "Tiramisú de temporada hecho con rompope."
+  }
+]

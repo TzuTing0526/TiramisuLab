@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tiramisú Lab en San Joaquín de Flores, Heredia.">
+  <title>Ubicación | Tiramisú Lab</title>
+  <link rel="icon" href="assets/img/logo.webp">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/tiramisu.css">
+  <link rel="stylesheet" href="assets/css/paginas.css">
+  <script src="assets/vendor/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/vendor/jquery.min.js" defer></script>
+  <script src="assets/js/config.js" defer></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/geoLocation.js" defer></script>
+</head>
+<body>
+<header id="inicio">
+  <p class="location">Tiramisú Lab</p>
+  <div class="site-nav wrap">
+    <a class="brand" href="index.html" aria-label="Tiramisú Lab, inicio"><img src="assets/img/logo.webp" width="72" height="72" alt="Tiramisú Lab"></a>
+    <button class="outline nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menú</button>
+    <nav id="site-menu" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <div class="dropdown">
+        <button class="dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Explorar</button>
+        <div class="dropdown-menu">
+          <a class="dropdown-item" href="index.html#sabores">Catálogo</a>
+          <a class="dropdown-item" href="sabores.html">Sabores</a>
+          <a class="dropdown-item" href="galeria.html">Galería</a>
+        </div>
+      </div>
+      <a href="acerca.html">Acerca de</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="ubicacion.html" aria-current="page">Ubicación</a>
+      <a href="autor.html">Autor</a>
+    </nav>
+    <a class="outline" href="index.html#sabores">Comprar</a>
+  </div>
+</header>
+<main class="wrap page-content">
+  <h1 class="page-title">Ubicación</h1>
+  <div class="content-stack">
+  <section class="content-panel"><h2>San Joaquín de Flores, Heredia</h2><p>Confirma el punto de entrega con Tiramisú Lab por WhatsApp antes de salir.</p>
+    <div class="map-actions">
+      <button class="button" type="button" id="geolocalizar">Usar mi ubicación</button>
+      <a class="outline" id="ruta" href="https://www.google.com/maps/dir/?api=1&amp;destination=10.000917%2C-84.162415" target="_blank" rel="noopener">Abrir ruta en Google Maps</a>
+    </div>
+    <p id="estado-mapa" role="status"></p>
+    <iframe id="mapa" title="Mapa de Google Maps" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </section>
+</div>
+  <nav class="page-next" aria-label="Páginas anterior y siguiente">
+    <a href="contacto.html">Anterior · Contacto</a>
+    <a href="autor.html">Siguiente · Autor</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer">
+    <div class="footer-id">
+      <img src="assets/img/logo.webp" width="48" height="48" alt="">
+      <div><p class="footer-name">Tiramisú Lab</p><p>San Joaquín de Flores, Heredia</p><p>© 2026 Tiramisú Lab</p></div>
+    </div>
+    <nav class="footer-links" aria-label="Accesos rápidos">
+      <a href="contacto.html">Contacto</a>
+      <a href="https://www.instagram.com/tiramisulab.cr/">Instagram</a>
+      <a href="https://wa.me/50672808088">WhatsApp</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=10.000917%2C-84.162415">Google Maps</a>
+    </nav>
+  </div>
+</footer>
+
+
+</body>
+</html>

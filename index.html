@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tiramisú Lab en San Joaquín de Flores, Heredia.">
+  <title>Inicio | Tiramisú Lab</title>
+  <link rel="icon" href="assets/img/logo.webp">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/tiramisu.css">
+  <link rel="stylesheet" href="assets/css/paginas.css">
+  <script src="assets/vendor/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/vendor/jquery.min.js" defer></script>
+  <script src="assets/js/config.js" defer></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/callAPIRest.js" defer></script>
+  <script src="assets/js/carrito.js" defer></script>
+</head>
+<body>
+<header id="inicio">
+  <p class="location">Tiramisú Lab</p>
+  <div class="site-nav wrap">
+    <a class="brand" href="index.html" aria-label="Tiramisú Lab, inicio"><img src="assets/img/logo.webp" width="72" height="72" alt="Tiramisú Lab"></a>
+    <button class="outline nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menú</button>
+    <nav id="site-menu" aria-label="Navegación principal">
+      <a href="index.html" aria-current="page">Inicio</a>
+      <div class="dropdown">
+        <button class="dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Explorar</button>
+        <div class="dropdown-menu">
+          <a class="dropdown-item" href="index.html#sabores">Catálogo</a>
+          <a class="dropdown-item" href="sabores.html">Sabores</a>
+          <a class="dropdown-item" href="galeria.html">Galería</a>
+        </div>
+      </div>
+      <a href="acerca.html">Acerca de</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="ubicacion.html">Ubicación</a>
+      <a href="autor.html">Autor</a>
+    </nav>
+    <button id="open-cart" class="outline" type="button">Carrito <span id="count">0</span></button>
+  </div>
+</header>
+<main>
+  <section class="wrap page-content" aria-labelledby="title">
+    <div class="row align-items-center gx-lg-5 gy-4 hero-row">
+      <div class="col-12 col-lg-5 intro">
+        <h1 id="title">Premium Italian Tiramisu</h1>
+        <p class="intro-text">You deserve a Tiramisu 💝</p>
+        <a class="button" href="#sabores">Explorar sabores</a>
+      </div>
+      <div class="col-12 col-lg-7">
+        <div id="vitrina" class="carousel slide" aria-label="Sabores destacados">
+          <div class="carousel-inner"></div>
+          <div class="slide-controls">
+            <button type="button" class="outline" data-bs-target="#vitrina" data-bs-slide="prev">Anterior</button>
+            <button type="button" class="outline" data-bs-target="#vitrina" data-bs-slide="next">Siguiente</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="catalog" id="sabores" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="section-heading"><h2 id="menu-title">Nuestros sabores</h2><p>₡3.500 por unidad</p></div>
+      <div class="catalog-controls">
+        <label>Categoría <select id="categoria"><option value="">Todas</option><option>Clásico</option><option>Especialidad</option><option>Temporada</option></select></label>
+        <label>Moneda <select id="moneda"><option value="CRC">CRC · Colones</option><option value="USD">USD · Dólares</option><option value="EUR">EUR · Euros</option></select></label>
+      </div>
+      <p id="estado-catalogo" role="status"></p>
+      <div class="products" id="productos"></div>
+      <noscript><p>Activa JavaScript para consultar el catálogo y usar el carrito.</p></noscript>
+    </div>
+  </section>
+  <section class="social-bar" aria-labelledby="social-title">
+    <div class="wrap"><h2 id="social-title">Redes y pedidos</h2>
+      <a class="outline" href="https://www.instagram.com/tiramisulab.cr/">Instagram</a>
+      <a class="button" href="https://wa.me/50672808088">WhatsApp</a>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer">
+    <div class="footer-id">
+      <img src="assets/img/logo.webp" width="48" height="48" alt="">
+      <div><p class="footer-name">Tiramisú Lab</p><p>San Joaquín de Flores, Heredia</p><p>© 2026 Tiramisú Lab</p></div>
+    </div>
+    <nav class="footer-links" aria-label="Accesos rápidos">
+      <a href="autor.html">Anterior · Autor</a>
+      <a href="sabores.html">Siguiente · Sabores</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="https://www.instagram.com/tiramisulab.cr/">Instagram</a>
+      <a href="https://wa.me/50672808088">WhatsApp</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=10.000917%2C-84.162415">Google Maps</a>
+    </nav>
+  </div>
+</footer>
+<dialog id="cart" aria-labelledby="cart-title">
+  <div class="drawer">
+    <div class="drawer-heading"><h2 id="cart-title">Tu carrito</h2><form method="dialog"><button class="close" aria-label="Cerrar carrito" autofocus>×</button></form></div>
+    <p id="empty">Tu carrito está vacío.</p>
+    <ul id="items" aria-label="Productos en el carrito"></ul>
+    <form id="checkout" hidden>
+      <p class="total"><strong>Total de productos</strong><output id="total" aria-live="polite"></output></p>
+      <label for="customer">Tu nombre</label>
+      <input id="customer" name="customer" autocomplete="name" maxlength="80" required>
+      <p class="payment-note">Envía el pedido por WhatsApp para confirmar la entrega y coordinar el pago.</p>
+      <button class="button" type="submit">Coordinar pago por WhatsApp</button>
+    </form>
+  </div>
+</dialog>
+</body>
+</html>

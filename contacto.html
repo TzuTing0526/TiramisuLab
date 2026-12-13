@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tiramisú Lab en San Joaquín de Flores, Heredia.">
+  <title>Contacto | Tiramisú Lab</title>
+  <link rel="icon" href="assets/img/logo.webp">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/tiramisu.css">
+  <link rel="stylesheet" href="assets/css/paginas.css">
+  <script src="assets/vendor/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/vendor/jquery.min.js" defer></script>
+  <script src="assets/js/config.js" defer></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/callAPIRest.js" defer></script>
+  <script src="assets/js/contacto.js" defer></script>
+</head>
+<body>
+<header id="inicio">
+  <p class="location">Tiramisú Lab</p>
+  <div class="site-nav wrap">
+    <a class="brand" href="index.html" aria-label="Tiramisú Lab, inicio"><img src="assets/img/logo.webp" width="72" height="72" alt="Tiramisú Lab"></a>
+    <button class="outline nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menú</button>
+    <nav id="site-menu" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <div class="dropdown">
+        <button class="dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Explorar</button>
+        <div class="dropdown-menu">
+          <a class="dropdown-item" href="index.html#sabores">Catálogo</a>
+          <a class="dropdown-item" href="sabores.html">Sabores</a>
+          <a class="dropdown-item" href="galeria.html">Galería</a>
+        </div>
+      </div>
+      <a href="acerca.html">Acerca de</a>
+      <a href="contacto.html" aria-current="page">Contacto</a>
+      <a href="ubicacion.html">Ubicación</a>
+      <a href="autor.html">Autor</a>
+    </nav>
+    <a class="outline" href="index.html#sabores">Comprar</a>
+  </div>
+</header>
+<main class="wrap page-content">
+  <h1 class="page-title">Contacto</h1>
+  <div class="content-stack">
+  <section class="content-panel"><h2>Contacta con Tiramisú Lab</h2><p>San Joaquín de Flores, Heredia, Costa Rica.</p><p><a href="https://wa.me/50672808088">WhatsApp · +506 7280 8088</a></p><p><a href="https://www.instagram.com/tiramisulab.cr/">Instagram · @tiramisulab.cr</a></p></section>
+  <section class="content-panel"><h2>Registro</h2>
+    <p>Al enviar, Tiramisú Lab guardará tus datos en Google Sheets y recibirá una copia por correo mediante Google Apps Script.</p>
+    <form method="post" action="https://script.google.com/macros/s/AKfycbxM0_mvzOR-z5cVV9ersGgJ7UZQbjuw2D_YxPC9skY5AptdVJowUzaxxO9s_xpQ5qQw/exec" id="registro" class="fields">
+      <div><label for="nombre">Nombre completo</label><input id="nombre" name="nombre" type="text" autocomplete="name" required maxlength="120"></div>
+      <div><label for="email">Correo electrónico</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="nacimiento">Fecha de nacimiento</label><input id="nacimiento" name="nacimiento" type="date" autocomplete="bday" min="1900-01-01" required></div>
+      <div><label for="ingreso">Rango de ingreso mensual en colones</label><input id="ingreso" name="ingreso" type="range" min="0" max="1500000" step="50000" value="350000" aria-describedby="rango"><output id="rango" for="ingreso"></output></div>
+      <input type="hidden" name="edad">
+      <fieldset><legend>Género</legend>
+        <label><input name="genero" type="radio" value="Femenino" required> Femenino</label>
+        <label><input name="genero" type="radio" value="Masculino"> Masculino</label>
+        <label><input name="genero" type="radio" value="Otro"> Otro</label>
+        <label><input name="genero" type="radio" value="Prefiero no indicarlo"> Prefiero no indicarlo</label>
+      </fieldset>
+      <fieldset><legend>Grados académicos</legend>
+        <label><input name="grado" type="checkbox" value="Ninguno"> Ninguno</label>
+        <label><input name="grado" type="checkbox" value="Primaria"> Primaria</label>
+        <label><input name="grado" type="checkbox" value="Secundaria"> Secundaria</label>
+        <label><input name="grado" type="checkbox" value="Técnico"> Técnico</label>
+        <label><input name="grado" type="checkbox" value="Universitario"> Universitario</label>
+      </fieldset>
+      <button id="enviar-registro" class="button wide" type="submit">Enviar registro</button>
+      <p class="wide" id="estado-registro" role="status"></p>
+    </form>
+  </section>
+  <dialog class="registro-dialog" id="confirmacion-registro" aria-labelledby="registro-titulo">
+    <h2 id="registro-titulo">Solicitud aceptada</h2>
+    <p>El servicio de correo aceptó tu solicitud de registro.</p>
+    <form method="dialog"><button class="button" type="submit" autofocus>Aceptar</button></form>
+  </dialog>
+</div>
+  <nav class="page-next" aria-label="Páginas anterior y siguiente">
+    <a href="galeria.html">Anterior · Galería</a>
+    <a href="ubicacion.html">Siguiente · Ubicación</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer">
+    <div class="footer-id">
+      <img src="assets/img/logo.webp" width="48" height="48" alt="">
+      <div><p class="footer-name">Tiramisú Lab</p><p>San Joaquín de Flores, Heredia</p><p>© 2026 Tiramisú Lab</p></div>
+    </div>
+    <nav class="footer-links" aria-label="Accesos rápidos">
+      <a href="contacto.html">Contacto</a>
+      <a href="https://www.instagram.com/tiramisulab.cr/">Instagram</a>
+      <a href="https://wa.me/50672808088">WhatsApp</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=10.000917%2C-84.162415">Google Maps</a>
+    </nav>
+  </div>
+</footer>
+
+
+</body>
+</html>

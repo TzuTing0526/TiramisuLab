@@ -1,0 +1,56 @@
+[
+  {
+    "id": "original",
+    "nombre": "Clásico",
+    "categoria": "Clásico",
+    "precio": 3500,
+    "imagen": "assets/img/productos/original.webp",
+    "alt": "Tiramisú espolvoreado con cacao",
+    "descripcion": "El tiramisú clásico, hecho con café."
+  },
+  {
+    "id": "matcha",
+    "nombre": "Matcha",
+    "categoria": "Especialidad",
+    "precio": 3500,
+    "imagen": "assets/img/productos/matcha.webp",
+    "alt": "Tiramisú verde cubierto de matcha",
+    "descripcion": "Tiramisú hecho con té matcha."
+  },
+  {
+    "id": "coco",
+    "nombre": "Coco",
+    "categoria": "Especialidad",
+    "precio": 3500,
+    "imagen": "assets/img/productos/coco.webp",
+    "alt": "Tiramisú cubierto de coco rallado",
+    "descripcion": "Tiramisú hecho con coco."
+  },
+  {
+    "id": "pistacho",
+    "nombre": "Pistacho",
+    "categoria": "Especialidad",
+    "precio": 3500,
+    "imagen": "assets/img/productos/pistacho.webp",
+    "alt": "Tiramisú decorado con pistacho picado",
+    "descripcion": "Tiramisú hecho con pistacho."
+  },
+  {
+    "id": "galleta",
+    "nombre": "Oreo",
+    "categoria": "Especialidad",
+    "precio": 3500,
+    "imagen": "assets/img/productos/galleta.webp",
+    "alt": "Tiramisú de Oreo cubierto con trozos de galleta",
+    "descripcion": "Tiramisú hecho con galletas Oreo."
+  },
+  {
+    "id": "navideno-especial",
+    "nombre": "Navideño",
+    "categoria": "Temporada",
+    "precio": 3500,
+    "imagen": "assets/img/productos/navideno-especial.webp",
+    "alt": "Tiramisú sobre un plato con ramas festivas",
+    "descripcion": "Tiramisú de temporada hecho con rompope."
+  }
+]
